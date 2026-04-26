@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #ff0000, #ffffff, #ff4d4d);
+  background-size: 300% 300%;
+  animation: bg 10s ease infinite;
+  color: #222;
+}
+
+@keyframes bg {
+  0% {background-position:0% 50%}
+  50% {background-position:100% 50%}
+  100% {background-position:0% 50%}
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(200,0,0,0.9);
+  padding: 12px;
+  text-align: center;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.lang-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 999;
+}
+
+section {
+  padding: 50px 15px;
+  text-align: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.95);
+  max-width: 750px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
